@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sharpie & Silvy — Persistent AI Character / Agent Runtime for creators and VTubers.">
+<title>Sharpie & Silvy</title>
+<style>
+:root{--bg:#f7fbff;--card:#fff;--text:#102a43;--muted:#486581;--line:#d9e2ec;--accent:#4aa3ff;--soft:#eaf4ff;--max:1040px}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:linear-gradient(#f7fbff,#fff);color:var(--text);line-height:1.6}
+.wrap{max-width:var(--max);margin:auto;padding:0 22px}header{position:sticky;top:0;background:#f7fbfff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800}.tag{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--soft);color:#1f6fb2;font-size:13px;font-weight:700;border:1px solid #cfe7ff}
+.hero{padding:82px 0 52px}h1{font-size:clamp(40px,7vw,70px);line-height:1.03;letter-spacing:-.045em;margin:14px 0 22px}.lead{max-width:820px;font-size:clamp(18px,2.3vw,24px);color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{display:inline-block;text-decoration:none;padding:12px 18px;border-radius:12px;border:1px solid var(--accent);font-weight:750}.primary{background:var(--accent);color:#fff}.secondary{color:#1f6fb2;background:#fff}
+section{padding:34px 0}h2{font-size:30px;letter-spacing:-.025em;margin:0 0 12px}.sub{color:var(--muted);max-width:860px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.status{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 28px #102a430d}.card h3{margin-top:0}.card p,.list{color:var(--muted)}
+.callout{margin-top:18px;padding:18px 20px;border-radius:16px;background:#f0f7ff;border:1px solid #cfe7ff;color:#214f76}footer{margin-top:42px;padding:34px 0 50px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:820px){.grid,.status{grid-template-columns:1fr}.hero{padding-top:58px}nav .tag{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><div class="brand">Sharpie &amp; Silvy</div><span class="tag">Pre-company · Pre-MVP</span></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><span class="tag">Persistent AI Character / Agent Runtime</span><h1>AI characters that can remain the same character over time.</h1><p class="lead">Sharpie &amp; Silvy is a persistent AI character and agent runtime for creators and VTubers, designed around long-term identity, memory, bounded tool use, verification, and recovery.</p><div class="actions"><a class="btn primary" href="#solution">See the product direction</a><a class="btn secondary" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/%EC%83%81%ED%98%84-%EA%B9%80-b0b84b342">Founder LinkedIn</a></div></div></section>
+<section><div class="wrap"><h2>The problem</h2><p class="sub">Many AI characters can hold short conversations, but long-running operation is harder. Identity can drift, memories can become stale or contradictory, tool actions can fail, and creators often have to connect memory, voice, avatars, OBS, evaluation, and recovery as separate systems.</p></div></section>
+<section id="solution"><div class="wrap"><h2>The proposed solution</h2><div class="grid">
+<div class="card"><h3>Persistent identity &amp; memory</h3><p>Separate character state, memory, relationships, learning data, evaluation history, and rollback state so a character can preserve continuity over time.</p></div>
+<div class="card"><h3>Bounded agent execution</h3><p>Approved tools, checkpoints, effect verification, and recovery logic are used so the runtime does not simply assume an action succeeded.</p></div>
+<div class="card"><h3>Creator workflow integration</h3><p>The runtime is being designed to connect voice, creator-provided avatar assets, and OBS/broadcast workflows.</p></div></div>
+<div class="callout"><strong>Avatar policy:</strong> the platform does not provide avatars. Creators bring and connect their own avatar assets to the runtime.</div></div></section>
+<section><div class="wrap"><h2>Who it is for</h2><p class="sub">The initial target users are solo and small-scale creators, VTubers, streamers, and virtual-character creators who want persistent AI characters but do not want to build every technical subsystem themselves.</p></div></section>
+<section><div class="wrap"><h2>Current stage</h2><div class="status">
+<div class="card"><h3>What exists today</h3><ul class="list"><li>Runtime architecture and active code development</li><li>Character-isolation and memory-system work</li><li>Bounded agent execution, checkpoint/recovery, and evidence controls</li><li>Automated and local validation for designated software paths</li></ul></div>
+<div class="card"><h3>Next validation milestones</h3><ul class="list"><li>Real target-GPU inference and training</li><li>Character-specific QLoRA/SFT and adapter validation</li><li>Voice, avatar, and OBS end-to-end integration</li><li>Human evaluation and small creator pilots</li><li>Repeat-usage and willingness-to-pay validation</li></ul></div></div>
+<div class="callout"><strong>Current status:</strong> pre-company and pre-MVP. This site does not claim completed target-hardware validation, external traction, revenue, or finished production deployment.</div></div></section>
+<section><div class="wrap"><h2>Founder</h2><p class="sub">Sanghyun Kim is a university student and solo developer in South Korea, currently building Sharpie &amp; Silvy and preparing the project for real compute validation, MVP testing, and early creator pilots.</p><div class="actions"><a class="btn secondary" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/%EC%83%81%ED%98%84-%EA%B9%80-b0b84b342">View LinkedIn</a></div></div></section>
+</main>
+<footer><div class="wrap"><strong>Sharpie &amp; Silvy</strong><br>Persistent AI Character / Agent Runtime · South Korea</div></footer>
+</body></html>
